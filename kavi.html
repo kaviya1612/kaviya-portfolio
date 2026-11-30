@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaviya Arulanatham | Portfolio</title>
+
+<style>
+/* ========== GENERAL ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0f14;
+    color: white;
+}
+
+section {
+    scroll-margin-top: 70px;
+    padding: 90px 10% 50px;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #111c1d;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    color: tan;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: powderblue;
+    transform: translateY(-2px);
+}
+
+/* ========== SECTION TITLES ========== */
+.section-title {
+    font-size: 26px;
+    color: #5b8def;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ========== HOME ========== */
+.home {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.home-text {
+    flex: 1 1 320px;
+}
+
+.home-text h1 {
+    font-size: 34px;
+}
+
+.home-text h1 span {
+    color: #5b8def;
+}
+
+.home-text p {
+    margin-top: 10px;
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.home-text a {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #5b8def;
+    color: #000;
+    padding: 10px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-text a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(91, 141, 239, 0.4);
+}
+
+/* ========== PROFILE PHOTO ========== */
+.home img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #5b8def;
+    flex-shrink: 0;
+}
+
+/* ========== ABOUT ========== */
+.about p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 20px;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.links {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.links a {
+    color: #5b8def;
+    margin: 0 10px;
+    text-decoration: none;
+    border: 1px solid #5b8def;
+    padding: 8px 18px;
+    border-radius: 20px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background-color: #5b8def;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+/* ========== SKILLS ========== */
+.skills-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.skill-card {
+    background-color: #151b23;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(91, 141, 239, 0.25);
+}
+
+.skill-card h3 {
+    color: #5b8def;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ========== PROJECTS ========== */
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.project-box {
+    background-color: #151b23;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(91, 141, 239, 0.2);
+}
+
+.project-box h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.project-box p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.project-box a {
+    color: #5b8def;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.project-box a:hover {
+    color: powderblue;
+}
+
+/* ========== CONTACT ========== */
+#contact {
+    padding-top: 100px;
+}
+
+.contact-box {
+    background-color: #151b23;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-box p {
+    margin: 12px 0;
+    color: #cccccc;
+}
+
+.contact-box a.send-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #5b8def;
+    color: #000;
+    padding: 10px 26px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-box a.send-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(91, 141, 239, 0.4);
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #11161d;
+    color: #777777;
+    font-size: 13px;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px 20px;
+        justify-content: center;
+    }
+
+    nav .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 100px 6% 40px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 30px;
+    }
+
+    .home img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .skill-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #contact {
+        padding-top: 80px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav>
+    <div class="logo">Kaviya</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- ========== HOME ========== -->
+<section id="home">
+
+    <div class="home">
+
+        <div class="home-text">
+
+            <h1>Hi, I'm <span>Kaviya</span></h1>
+
+            <p>Python Backend Developer | Full Stack Developer</p>
+
+            <p>
+                I build REST APIs and web applications using Python,
+                Django, Django REST Framework, React.js, and SQL.
+            </p>
+
+            <a href="#projects">View My Work</a>
+
+        </div>
+
+        <!-- YOUR PHOTO: PATH CORRECTED -->
+     <img src="./image/profile.jpeg" alt="Kaviya">
+    </div>
+
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="about">
+
+    <h1 class="section-title">About Me</h1>
+
+    <p>
+        Hi, I'm Kaviya Arulanatham, a Computer Science and Engineering
+        graduate passionate about Backend Development. I have hands-on
+        experience in Python, Django, Django REST Framework, React.js,
+        JavaScript, and SQL. I enjoy developing RESTful APIs, building
+        database-driven applications, solving real-world problems, and
+        writing clean, maintainable code. I am eager to begin my career
+        as a Python Backend or Full Stack Developer while continuously
+        improving my technical skills.
+    </p>
+
+    <div class="links">
+
+        <a href="https://github.com/kaviya1612"
+           target="_blank"
+           rel="noopener noreferrer">
+           GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/kaviya-arulanatham"
+           target="_blank"
+           rel="noopener noreferrer">
+           LinkedIn
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills">
+
+    <h1 class="section-title">Skills</h1>
+
+    <div class="skills-box">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>
+                Python<br>
+                JavaScript<br>
+                HTML5 & CSS3
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Backend</h3>
+            <p>
+                Django<br>
+                Django REST Framework<br>
+                REST API Development<br>
+                CRUD Operations
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Database</h3>
+            <p>
+                SQL<br>
+                MySQL<br>
+                MongoDB
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Frontend</h3>
+            <p>
+                React.js<br>
+                HTML<br>
+                CSS
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p>
+                Git & GitHub<br>
+                VS Code<br>
+                Postman
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Other Skills</h3>
+            <p>
+                JWT Authentication<br>
+                Django ORM<br>
+                Python Debugging<br>
+                OOP
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects">
+
+    <h1 class="section-title">Projects</h1>
+
+    <div class="projects-list">
+
+        <!-- PROJECT 1 -->
+        <div class="project-box">
+
+            <h3>HelpDesk Pro – Support Ticket Management System</h3>
+
+            <p>
+                Full-stack ticket management application with user
+                registration, role-based access, ticket creation,
+                assignment, categories, priorities, status tracking,
+                messaging, history, and email notifications.
+            </p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                Django REST Framework, React.js, MySQL, JWT
+            </p>
+
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-box">
+
+            <h3>Mini Issue Tracker API</h3>
+
+            <p>
+                RESTful API for creating, managing, and tracking issues
+                with CRUD operations, filtering, pagination, validation,
+                and centralized error handling.
+            </p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                Node.js, Express.js, MongoDB
+            </p>
+
+            <a href="https://github.com/kaviya1612/mini-issue-tracker"
+               target="_blank"
+               rel="noopener noreferrer">
+               View Code →
+            </a>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-box">
+
+            <h3>AI-Based Facial Emotion Detection</h3>
+
+            <p>
+                AI-based emotion recognition system using face detection
+                and a CNN model to classify seven facial emotions.
+            </p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                Python, OpenCV, TensorFlow, CNN
+            </p>
+
+            <a href="https://github.com/kaviya1612/ai-smart-monitoring-system"
+               target="_blank"
+               rel="noopener noreferrer">
+               View Code →
+            </a>
+
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-box">
+
+            <h3>E-Commerce Backend System</h3>
+
+            <p>
+                Backend REST API application for user authentication,
+                product management, shopping cart, and order processing.
+            </p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                Python, Django REST Framework, Postman
+            </p>
+
+            <a href="https://github.com/kaviya1612/e-commerce-backend"
+               target="_blank"
+               rel="noopener noreferrer">
+               View Code →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact">
+
+    <h1 class="section-title">Contact</h1>
+
+    <div class="contact-box">
+
+        <p>✉ kaviya.software16@gmail.com</p>
+
+        <p>📞 +91 6379928525</p>
+
+        <p>📍 Chennai, India</p>
+
+        <a class="send-btn"
+           href="mailto:kaviya.software16@gmail.com">
+           Send Message
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+    © 2026 Kaviya Arulanatham | Portfolio
+</footer>
+
+</body>
+</html>
